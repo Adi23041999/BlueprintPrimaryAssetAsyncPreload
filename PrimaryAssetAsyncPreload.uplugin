@@ -1,0 +1,27 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Primary Asset Async Preload",
+  "Description": "",
+  "Category": "Other",
+  "CreatedBy": "Adrian Kozioł - Game Programmer",
+  "CreatedByURL": "https://www.fab.com/sellers/Adi",
+  "DocsURL": "",
+  "FabURL": "",
+  "SupportURL": "",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "PrimaryAssetAsyncPreload",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "PlatformAllowList": null,
+      "PlatformDenyList": null
+    }
+  ],
+  "Plugins": []
+}
